@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flexbox Example</title>
+<style>
+
+  /* FLEX CONTAINER */
+
+  .container {
+
+    display: flex;               /* Enable flexbox */
+
+    flex-direction: row;         /* Row layout (default) */
+
+    flex-wrap: wrap;             /* Allow items to wrap to next line */
+
+    justify-content: space-around; /* Horizontal spacing */
+
+    align-items: center;         /* Vertical alignment */
+
+    border: 2px solid #333;
+
+    padding: 10px;
+
+    height: 250px;
+
+  }
+ 
+  /* FLEX ITEMS */
+
+  .item {
+
+    background-color: lightblue;
+
+    padding: 0px;
+
+    margin: 10px;
+
+    flex: 1 1 100px;   /* flex-grow | flex-shrink | flex-basis */
+
+    text-align: center;
+
+    font-size: 18px;
+
+  }
+ 
+  /* Override alignment for a single item */
+
+  .item.special {
+
+    align-self: flex-end;
+
+    background-color: lightcoral;
+
+  }
+</style>
+</head>
+<body>
+ 
+<h2>Flexbox Full Example</h2>
+<div class="container">
+<div class="item">Item 1</div>
+<div class="item special">Item 2 (special)</div>
+<div class="item">Item 3</div>
+<div class="item">Item 4</div>
+<div class="item">Item 5</div>
+</div>
+ 
+</body>
+</html>
